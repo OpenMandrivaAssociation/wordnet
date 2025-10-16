@@ -7,7 +7,7 @@
 
 Name:		wordnet
 Version:	3.1
-Release:	5
+Release:	6
 Summary:	A lexical database for the English language
 Group:		Sciences/Other
 License:	MIT
