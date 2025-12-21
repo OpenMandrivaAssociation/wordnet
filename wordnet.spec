@@ -15,6 +15,11 @@ URL:		https://wordnet.princeton.edu
 Source0:	http://wordnet.princeton.edu/3.0/%{Name}-3.0.tar.bz2
 Source1:	http://wordnetcode.princeton.edu/wn%{version}.dict.tar.gz
 Requires:	%{libname} = %{version}
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(fontconfig)
 BuildRequires:	pkgconfig(xext)
 BuildRequires:	pkgconfig(xft)
