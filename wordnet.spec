@@ -87,7 +87,9 @@ tar xf %{S:1}
 %make_build
 
 %install
-%make_install
+# make -j install relinks libWN and wn while install-binPROGRAMS
+# already decided those files were missing, so only the wnb script lands.
+%make_install -j1
 
 mkdir -p %{buildroot}%{_datadir}/applications/
 cat > %{buildroot}%{_datadir}/applications/wordnet.desktop << EOF
