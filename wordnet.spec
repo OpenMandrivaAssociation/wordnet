@@ -84,12 +84,12 @@ tar xf %{S:1}
 
 %build
 %configure
-%make_build
+# %configure's slibtoolize installs a stub ltmain.sh. The generated
+# ./libtool exits 0 without compiling, so drive the real driver.
+%make_build LIBTOOL=slibtool-shared
 
 %install
-# make -j install relinks libWN and wn while install-binPROGRAMS
-# already decided those files were missing, so only the wnb script lands.
-%make_install -j1
+%make_install LIBTOOL=slibtool-shared
 
 mkdir -p %{buildroot}%{_datadir}/applications/
 cat > %{buildroot}%{_datadir}/applications/wordnet.desktop << EOF
