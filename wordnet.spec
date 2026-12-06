@@ -38,6 +38,8 @@ https://src.fedoraproject.org/rpms/wordnet/raw/rawhide/f/wordnet-3.0-fix_man.pat
 https://src.fedoraproject.org/rpms/wordnet/raw/rawhide/f/wordnet-3.0-wishwn_manpage.patch
 https://src.fedoraproject.org/rpms/wordnet/raw/rawhide/f/wordnet-3.0-use_system_tk_headers.patch
 https://src.fedoraproject.org/rpms/wordnet/raw/rawhide/f/wordnet-3.0-libtool.patch
+# libWN.la is installed under lib/.libs. -lWN does not look there.
+wordnet-3.0-libwn-la.patch
 https://src.fedoraproject.org/rpms/wordnet/raw/rawhide/f/wordnet-3.0-error_message.patch
 https://src.fedoraproject.org/rpms/wordnet/raw/rawhide/f/wordnet-3.0-Pass-compilation-with-Werror-format-security.patch
 

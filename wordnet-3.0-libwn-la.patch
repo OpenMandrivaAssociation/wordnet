@@ -1,0 +1,10 @@
+--- WordNet-3.0/src/Makefile.am	2026-12-06 07:51:32.514433868 +0100
++++ WordNet-3.0/src/Makefile.am	2026-12-06 07:51:32.514517639 +0100
+@@ -7,6 +7,6 @@
+ wn_SOURCES = wn.c
+ wn_CPPFLAGS = $(INCLUDES)
+ wn_LDADD = $(LDADD)
+-LDADD = -L$(top_srcdir)/lib -lWN
++LDADD = $(top_builddir)/lib/libWN.la
+ INCLUDES = -I$(top_srcdir) -I$(top_srcdir)/include $(TCL_INCLUDE_SPEC) $(TK_XINCLUDES) -I$(TK_PREFIX)/include
+ 
