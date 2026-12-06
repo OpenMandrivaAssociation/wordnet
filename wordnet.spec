@@ -84,7 +84,7 @@ tar xf %{S:1}
 
 %build
 %configure
-# %configure's slibtoolize installs a stub ltmain.sh. The generated
+# configure's slibtoolize installs a stub ltmain.sh. The generated
 # ./libtool exits 0 without compiling, so drive the real driver.
 %make_build LIBTOOL=slibtool-shared
 
